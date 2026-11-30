@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-30T17:00:45.112Z",
+  "updated": "2026-11-30T21:13:59.622Z",
   "categories": {
     "Java Web": {
       "color": 1,
@@ -586,12 +586,23 @@
     },
     {
       "id": "mx3il4iy96oi",
-      "createdAt": 1796058044458,
       "name": "EBI- ESPACIO AUTONOMÍA CURRICULAR | Programa Planeamiento Educativo",
       "url": "https://planeamientoeducativo.utu.edu.uy/ebi-espacio-autonomia-curricular",
       "icon": "",
       "category": "DGEIP",
       "description": "Recurso de DGEIP: EBI- ESPACIO AUTONOMÍA CURRICULAR | Programa Planeamiento Educativo.",
+      "image": "",
+      "favorite": true,
+      "createdAt": 1796058044458
+    },
+    {
+      "id": "mx3rmsot4v6b",
+      "createdAt": 1796073238973,
+      "name": "Relevamiento de salas V2 -GitHub",
+      "url": "https://adelvalle2010.github.io/relevamiento-salas/app-web/Index.html",
+      "icon": "",
+      "category": "Herramientas",
+      "description": "Herramienta de diseño web sobre HTML y la estructura de una página.",
       "image": "",
       "favorite": true
     }
