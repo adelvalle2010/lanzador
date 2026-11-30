@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-17T00:14:16.262Z",
+  "updated": "2026-11-30T17:00:45.112Z",
   "categories": {
     "Java Web": {
       "color": 1,
@@ -575,12 +575,23 @@
     },
     {
       "id": "mwjxwpp40l5v",
-      "createdAt": 1794874455832,
       "name": "Mi Cuaderno de Recursos V2",
       "url": "https://micuadernoderecursos-nuevo.profe-eliza17.workers.dev/?c=adelvalle",
       "icon": "",
       "category": "Herramientas",
       "description": "Curso de Herramientas: Mi Cuaderno de Recursos V2.",
+      "image": "",
+      "favorite": true,
+      "createdAt": 1794874455832
+    },
+    {
+      "id": "mx3il4iy96oi",
+      "createdAt": 1796058044458,
+      "name": "EBI- ESPACIO AUTONOMÍA CURRICULAR | Programa Planeamiento Educativo",
+      "url": "https://planeamientoeducativo.utu.edu.uy/ebi-espacio-autonomia-curricular",
+      "icon": "",
+      "category": "DGEIP",
+      "description": "Recurso de DGEIP: EBI- ESPACIO AUTONOMÍA CURRICULAR | Programa Planeamiento Educativo.",
       "image": "",
       "favorite": true
     }
