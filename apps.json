@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-11T03:11:30.060Z",
+  "updated": "2026-12-11T03:11:33.150Z",
   "categories": {
     "Java Web": {
       "color": 1,
@@ -608,14 +608,14 @@
     },
     {
       "id": "mxiet2i2ntrn",
-      "createdAt": 1796958689258,
       "name": "Administración de Sistemas Operativos 2027",
       "url": "https://adelvalle2010.github.io/curso-administrador-de-sistemas-operativos/",
       "icon": "",
       "category": "",
       "description": "Cada clase tiene su presentación (flechas para avanzar, N notas del docente, ESC índice, P imprimir). Cada unidad tiene manual teórico con citas, manual interactivo con terminal simulada, autoevaluación de más de 10 preguntas, juegos de rep",
       "image": "",
-      "favorite": false
+      "favorite": true,
+      "createdAt": 1796958689258
     }
   ]
 }
